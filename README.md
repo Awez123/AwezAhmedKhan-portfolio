@@ -1,7 +1,7 @@
 # Awez Ahmed Khan — Portfolio
 
 This repository contains a Vite + React portfolio site with Tailwind CSS. The site is configured to build and deploy to GitHub Pages via a GitHub Actions workflow.
-
+https://awez123.github.io/AwezAhmedKhan-portfolio/
 Local setup (Windows `cmd.exe`):
 
 ```
